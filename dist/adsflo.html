@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>adsflo.</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white">
+  <nav class="w-full bg-[#0b1a2d] border-b border-gray-800/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Left: Brand -->
+        <div class="flex items-center">
+          <span class="text-xl font-semibold tracking-wide">
+            <span class="inline-block bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-sky-500">ads</span>
+            <span class="ml-1 inline-block bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 to-blue-400 pl-0.5">flo.</span>
+          </span>
+        </div>
+
+        <!-- Right: Buttons -->
+        <div class="flex items-center space-x-3">
+          <a href="#Log in" class="px-4 py-2 rounded-full font-semibold text-white bg-gradient-to-r from- to-indigo-600 hover:from-sky-600 hover:to-indigo-700 transition shadow">
+            Log in
+          </a>
+
+          <!-- Signup Button (blue gradient) -->
+          <a href="#signup" class="px-4 py-2 rounded-full font-semibold text-white bg-gradient-to-r from-slate-600 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 transition shadow">
+            Sign up
+          </a>
+         <div class="md:hidden sm:block text-3xl">
+            <a href="#">&#8801 </a>
+        </div> 
+        </div>
+      </div>
+    </div>
+</nav>
+     <!-- Hero Section -->
+<section class="w-full bg-gradient-to-br from-[#0b1a2b] to-[#0a1a32] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-20 sm:py-28 lg:py-40 flex flex-col items-center text-center gap-6">
+    <!-- Hero Title -->
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
+      Discover and Ship<br class="hidden sm:block" /> Winning Ad Creatives
+    </h1>
+
+    <!-- Subheading -->
+    <p class="max-w-2xl text-lg sm:text-xl opacity-90">
+      Get inspiration from top brands creating winning ads. Share, save, and discover new ads every day for free.
+    </p>
+
+    <!-- CTA Buttons -->
+    <div class="flex flex-wrap items-center justify-center gap-4 mt-2">
+      <!-- Chrome Extension button (outlined) -->
+      <button class="px-6 py-3 rounded-full border border-white/40 text-white bg-transparent hover:bg-white/10 transition">
+        Chrome Extension
+      </button>
+
+      <!-- Signup button (filled) -->
+      <a href="#" class="px-6 py-3 rounded-full bg-[#1e9be6] hover:bg-[#1481c9] transition text-white font-semibold">
+        Signup for Free
+        <!-- Optional icon can be added here -->
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="w-full flex justify-center py-6">
+  <div class="w-full max-w-6xl px-6 mx-auto">
+    <div class="mx-0 sm:mx-0" style="padding-left:30px; padding-right:30px;">
+      <img src="https://www.adsflo.ai/hero.svg" alt="" class="w-full object-contain mx-auto" />
+      <img class="w-full hidden md:block" src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg" alt="">
+    </div>
+  </div>
+</section>
+<!-- Responsive banner with the requested text -->
+<div class="bg-[#0b2542] text-white py-6">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <p class="text-center text-2xl sm:text-3xl md:text-4xl font-semibold tracking-wide">
+      Trusted by 50+ Growing Brands
+    </p>
+  </div>
+</div>
+<!-- Animated left-to-right logos marquee (Tailwind CSS) -->
+<div class="relative w-full bg-[#0b2542] overflow-hidden py-5">
+  <!-- Optional subtle mask for fade edges -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true"
+       style="mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);"></div>
+
+  <!-- Scrolling track (two identical strips for seamless loop) -->
+  <div class="flex w-max animate-marquee" aria-label="brand logos marquee">
+    <!-- Row 1 -->
+    <div class="flex items-center gap-14 px-8">
+      <span class="text-white font-semibold tracking-wide">Master Chow</span>
+      <span class="text-white font-semibold tracking-wide">FAE Beauty</span>
+      <span class="text-white font-semibold tracking-wide">Two Brothers Organic Farms</span>
+      <span class="text-white font-semibold tracking-wide">ZOLA</span>
+      <span class="text-white font-semibold tracking-wide">Bagrry’s</span>
+      <span class="text-white font-semibold tracking-wide">Drawn</span>
+      <!-- Repeat for a richer loop -->
+      <span class="text-white font-semibold tracking-wide">Master Chow</span>
+      <span class="text-white font-semibold tracking-wide">FAE Beauty</span>
+      <span class="text-white font-semibold tracking-wide">Two Brothers Organic Farms</span>
+      <span class="text-white font-semibold tracking-wide">ZOLA</span>
+      <span class="text-white font-semibold tracking-wide">Bagrry’s</span>
+      <span class="text-white font-semibold tracking-wide">Drawn</span>
+    </div>
+
+    <!-- Duplicate strip to ensure seamless looping -->
+    <div class="flex items-center gap-14 px-8">
+      <span class="text-white font-semibold tracking-wide">Master Chow</span>
+      <span class="text-white font-semibold tracking-wide">FAE Beauty</span>
+      <span class="text-white font-semibold tracking-wide">Two Brothers Organic Farms</span>
+      <span class="text-white font-semibold tracking-wide">ZOLA</span>
+      <span class="text-white font-semibold tracking-wide">Bagrry’s</span>
+      <span class="text-white font-semibold tracking-wide">Drawn</span>
+      <span class="text-white font-semibold tracking-wide">Master Chow</span>
+      <span class="text-white font-semibold tracking-wide">FAE Beauty</span>
+      <span class="text-white font-semibold tracking-wide">Two Brothers Organic Farms</span>
+      <span class="text-white font-semibold tracking-wide">ZOLA</span>
+      <span class="text-white font-semibold tracking-wide">Bagrry’s</span>
+      <span class="text-white font-semibold tracking-wide">Drawn</span>
+    </div>
+  </div>
+</div>
+<!-- Tailwind CSS version: "Why Choose AdsFlo?" hero snippet (only the core part) -->
+<section class="bg-gradient-to-b from-[#0b2542] to-[#0b2542] text-white min-h-[320px] flex items-center justify-center">
+  <div class="text-center px-4 py-6 max-w-2xl">
+    <h1 class="text-4xl md:text-5xl font-bold mb-3">Why Choose AdsFlo?</h1>
+    <p class="text-lg md:text-xl leading-relaxed opacity-90">
+      Your ultimate solution for organized, insightful, and collaborative ad management.
+    </p>
+  </div>
+</section>
+      <!-- centre section -->
+       <!-- Tailwind CSS version: Two-panel AdsFlo-like layout (core part only) -->
+<section class="min-h-screen bg-[#0b2542] text-white">
+  <div class="container mx-auto grid grid-cols-2 gap-8 px-6 py-12 max-w-7xl">
+    <!-- Left: Sealed Ad Saving showcase (simulated) -->
+    <div class="flex items-center justify-center rounded-2xl bg-[#0e1b36] p-6 shadow-lg">
+      <div class="flex gap-6 items-center">
+        <div class="w-40 h-60 rounded-xl bg-[#1f2a4a] shadow-md flex items-center justify-center text-lg font-semibold"> <img src="https://www.adsflo.ai/images/choose-card1.png" alt=""> </div>
+        <div class="w-40 h-60 rounded-xl bg-[#20315a] shadow-md flex items-center justify-center text-lg font-semibold"> <img src="https://www.adsflo.ai/images/choose-card2.png" alt=""></div>
+        <div class="w-40 h-60 rounded-xl bg-[#1c2a4f] shadow-md flex items-center justify-center text-lg font-semibold"><img src="https://www.adsflo.ai/images/choose-card3.png" alt=""></div>
+      </div>
+    </div>
+
+    <!-- Right: Info panels stack -->
+    <div class="flex flex-col justify-between gap-6">
+      <!-- Panel 1 -->
+      <div class="bg-[#162748] rounded-2xl p-6 shadow-inner">
+        <h3 class="text-xl md:text-2xl font-bold text-center mb-2">Community Database</h3>
+        <p class="text-center text-sm md:text-base text-gray-300 mb-4">
+          Search top ads curated by the community members.
+        </p>
+        <!-- Search bar -->
+        <div class="flex justify-center">
+          <div class="flex items-center w-full max-w-md bg-white rounded-full px-4 py-3 shadow">
+            <span class="text-gray-400 mr-2">🔎</span>
+            <input class="flex-1 outline-none text-gray-700" type="text" placeholder="Search ads by keywords or brands." />
+          </div>
+        </div>
+        <!-- Avatars row -->
+        <div class="flex justify-center items-center gap-3 mt-4">
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+        </div>
+        <div class="flex justify-center mt-4">
+          <button class="bg-[#1e90ff] hover:bg-[#1c86e6] text-white font-semibold py-2 px-5 rounded-full shadow">
+            Share
+          </button>
+        </div>
+      </div>
+
+      <!-- Panel 2 -->
+      <div class="bg-[#162748] rounded-2xl p-6 shadow-inner">
+        <h3 class="text-xl md:text-2xl font-bold text-center mb-2">Collaborate &amp; Share</h3>
+        <p class="text-center text-sm md:text-base text-gray-300 mb-4">
+          Invite team members and share curated collections effortlessly.
+        </p>
+        <div class="flex justify-center items-center gap-3 mt-4">
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+          <span class="inline-block w-8 h-8 rounded-full bg-gray-300" aria-label="avatar"></span>
+        </div>
+        <div class="flex justify-center mt-4">
+          <button class="bg-[#22c55e] hover:bg-[#16a34a] text-white font-semibold py-2 px-6 rounded-full shadow">
+            Share
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Tailwind CSS version: "What Our Users Say" testimonial cards section (core part) -->
+<section class="bg-[#0b2542] text-white py-16">
+  <div class="container mx-auto px-6">
+    <!-- Section intro -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-2">What Our Users Say</h2>
+      <p class="text-sm md:text-base text-gray-200/90 max-w-2xl mx-auto">
+        Hear from marketers, agencies, and entrepreneurs who trust AdsFlo to elevate their ad management.
+      </p>
+    </div>
+
+    <!-- Cards grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Card 1 -->
+      <article class="bg-[#162748] rounded-2xl shadow-md p-6 border border-white/10">
+        <div class="flex items-start gap-4 mb-4">
+          <img src="https://dummyimage.com/40x40/4b8bf5/ffffff.png&text=U" alt="" class="w-10 h-10 rounded-full" />
+          <div>
+            <h3 class="text-lg font-semibold">Aishwarya</h3>
+            <p class="text-sm text-gray-300">Co-Founder · True Umami, Ads agency</p>
+          </div>
+          <span class="ml-auto rounded-full bg-blue-600 w-6 h-6 flex items-center justify-center text-xs">in</span>
+        </div>
+        <p class="mb-4 text-gray-200">
+          Can't imagine my workday without AdsFlo.
+          We use AdsFlo daily to creative strategy research for all our clients. If you're into creating ads for your brand, AdsFlo is a must-have tool in your kitty.
+        </p>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="bg-[#162748] rounded-2xl shadow-md p-6 border border-white/10">
+        <div class="flex items-start gap-4 mb-4">
+          <img src="https://dummyimage.com/40x40/4b8bf5/ffffff.png&text=B" alt="" class="w-10 h-10 rounded-full" />
+          <div>
+            <h3 class="text-lg font-semibold">Anubha</h3>
+            <p class="text-sm text-gray-300">Co-Founder · Neopop, Beverage Brand</p>
+          </div>
+          <span class="ml-auto rounded-full bg-blue-600 w-6 h-6 flex items-center justify-center text-xs">in</span>
+        </div>
+        <p class="mb-4 text-gray-200">
+          10x better than Facebook ads library.
+          AdsFlo has been a game-changer for us. It allows us to streamline the complete process of discovering new ads, storing and sharing them for referencing later.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="bg-[#0b2542] text-white py-16">
+  <div class="container mx-auto px-6 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
+      Frequently Asked Questions
+    </h2>
+    <p class="text-base md:text-lg text-gray-200/90 max-w-2xl mx-auto">
+      Find clear answers to the most commonly asked questions about AdsFlo and its features.
+    </p>
+  </div>
+</section>
+<!-- FAQ / Frequently Asked Questions – accordions (Tailwind CSS) -->
+<section class="bg-[#0b2542] text-white py-16">
+  <div class="max-w-4xl mx-auto px-6">
+    <!-- Accordion item -->
+    <details class="mb-6 bg-[#0e1b36] rounded-xl border border-white/10 p-5 cursor-pointer group">
+      <summary class="flex items-center justify-between text-lg md:text-xl font-semibold list-none">
+        What is AdsFlo?
+        <span class="ml-4 group-open:rotate-180 transition-transform duration-200">▾</span>
+      </summary>
+      <div class="mt-3 text-sm md:text-base text-gray-200 leading-relaxed:
+                  max-h-0 overflow-hidden group-open:max-h-screen group-open:mt-2">
+        AdsFlo is your ultimate solution for organized, insightful, and collaborative ad management.
+      </div>
+    </details>
+
+    <!-- Repeatable item -->
+    <details class="mb-6 bg-[#0e1b36] rounded-xl border border-white/10 p-5 cursor-pointer group">
+      <summary class="flex items-center justify-between text-lg md:text-xl font-semibold list-none">
+        How do I install the Chrome extension?
+        <span class="ml-4 group-open:rotate-180 transition-transform duration-200">▾</span>
+      </summary>
+      <div class="mt-3 text-sm md:text-base text-gray-200 leading-relaxed max-h-0 overflow-hidden group-open:max-h-screen group-open:mt-2">
+        Install from the Chrome Web Store, then pin AdsFlo to your toolbar and follow the on-screen prompts.
+      </div>
+    </details>
+
+    <details class="mb-6 bg-[#0e1b36] rounded-xl border border-white/10 p-5 cursor-pointer group">
+      <summary class="flex items-center justify-between text-lg md:text-xl font-semibold list-none">
+        Is AdsFlo free?
+        <span class="ml-4 group-open:rotate-180 transition-transform duration-200">▾</span>
+      </summary>
+      <div class="mt-3 text-sm md:text-base text-gray-200 leading-relaxed max-h-0 overflow-hidden group-open:max-h-screen group-open:mt-2">
+        Yes, AdsFlo offers a free tier with essential features. Upgrade available for advanced tools.
+      </div>
+    </details>
+
+    <details class="mb-6 bg-[#0e1b36] rounded-xl border border-white/10 p-5 cursor-pointer group">
+      <summary class="flex items-center justify-between text-lg md:text-xl font-semibold list-none">
+        Can I collaborate with my team?
+        <span class="ml-4 group-open:rotate-180 transition-transform duration-200">▾</span>
+      </summary>
+      <div class="mt-3 text-sm md:text-base text-gray-200 leading-relaxed max-h-0 overflow-hidden group-open:max-h-screen group-open:mt-2">
+        Absolutely. Invite teammates and share curated collections to streamline teamwork.
+      </div>
+    </details>
+  </div>
+</section>
+<!-- Tailwind CSS version: Full-width hero banner with background image -->
+<section class="w-full h-96 md:h-[420px] bg-cover bg-center rounded-xl"
+  style="background-image: url('https://images.pexels.com/photos/5380594/pexels-photo-5380594.jpeg');">
+  <div class="h-full w-full bg-black/40 rounded-xl flex items-center justify-center">
+    <div class="text-center text-white px-6">
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 drop-shadow-lg">
+        Start Saving Ads Today!
+      </h1>
+      <div class="flex items-center justify-center gap-4">
+        <a href="#" class="px-5 py-3 rounded-full bg-white text-[#0b2542] font-semibold shadow">
+          Chrome Extension
+        </a>
+        <a href="#" class="px-6 py-3 rounded-full bg-blue-600 text-white font-semibold shadow">
+          Get Started for Free
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Tailwind CSS version: footer with links and social icons -->
+<footer class="bg-[#0b2542] text-white py-8">
+  <div class="container mx-auto px-6">
+    <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-6 mb-6">
+      <!-- Brand -->
+      <div class="flex items-center space-x-2">
+        <span class="text-2xl font-bold">ads</span>
+        <span class="text-lg font-semibold bg-[#1e90ff] text-white px-2 py-1 rounded">flo</span>
+      </div>
+
+      <!-- Top action pills -->
+      <nav class="hidden md:flex items-center space-x-3">
+        <a class="px-3 py-2 rounded-full border border-white/20 text-sm" href="#">Sign Up</a>
+        <a class="px-3 py-2 rounded-full border border-white/20 text-sm" href="#">Log In</a>
+        <a class="px-3 py-2 rounded-full border border-white/20 text-sm" href="#">Chrome Extension</a>
+        <a class="px-3 py-2 rounded-full border border-white/20 text-sm" href="#">Meta Ads Library</a>
+        <a class="px-3 py-2 rounded-full border border-white/20 text-sm" href="#">Privacy Policy</a>
+        <a class="px-3 py-2 rounded-full border border-white/20 text-sm" href="#">Terms of Service</a>
+      </nav>
+
+      <!-- Contact button (mobile-friendly) -->
+      <button class="px-4 py-2 rounded-full border border-white/20 text-sm md:hidden">Contact Us</button>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:justify-between gap-6 md:gap-0 pt-4">
+      <!-- Contact button for larger screens -->
+      <button class="hidden md:inline-block px-4 py-2 rounded-full border border-white/20 text-sm">Contact Us</button>
+
+      <!-- Copyright -->
+      <p class="text-sm text-gray-300">&copy; 2025 <span class="underline decoration-2">AdsFlo</span>. All Rights Reserved.</p>
+
+      <!-- Social icons (placeholders) -->
+      <div class="flex items-center space-x-4">
+        <a href="#" aria-label="Instagram" class="w-6 h-6 inline-block bg-gray-400 rounded-full"></a>
+        <a href="#" aria-label="LinkedIn" class="w-6 h-6 inline-block bg-gray-400 rounded-full"></a>
+        <a href="#" aria-label="Twitter/X" class="w-6 h-6 inline-block bg-gray-400 rounded-full"></a>
+      </div>
+    </div>
+  </div>
+</footer>
+  </main>
+</body>
+</html>
